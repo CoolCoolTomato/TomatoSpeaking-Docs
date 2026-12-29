@@ -14,7 +14,7 @@ Choose the package for your computer from [Tomato Speaking releases](https://git
 | Intel Mac | [TomatoSpeaking-0.1.0-macos-x64.dmg](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/download/v0.1.0/TomatoSpeaking-0.1.0-macos-x64.dmg) |
 | Windows x64 | [TomatoSpeaking-0.1.0-windows-x64-setup.exe](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/download/v0.1.0/TomatoSpeaking-0.1.0-windows-x64-setup.exe) |
 
-On macOS, open the disk image and drag Tomato Speaking to Applications. On Windows, open the installer and follow the prompts. The initial packages are preview builds. The macOS builds are not notarized and the Windows installer is not signed by a verified publisher. See the release notes for details.
+On macOS, open the disk image and drag Tomato Speaking to Applications. On Windows, open the installer and follow the prompts. The initial packages are preview builds. The macOS installers are signed with Developer ID and notarized by Apple. The Windows installer is unsigned. See the release notes for details.
 
 ## Start practising
 
