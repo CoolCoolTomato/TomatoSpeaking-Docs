@@ -14,7 +14,7 @@
 | 搭载 Intel 芯片的 Mac | [TomatoSpeaking-0.1.0-macos-x64.dmg](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/download/v0.1.0/TomatoSpeaking-0.1.0-macos-x64.dmg) |
 | Windows x64 | [TomatoSpeaking-0.1.0-windows-x64-setup.exe](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/download/v0.1.0/TomatoSpeaking-0.1.0-windows-x64-setup.exe) |
 
-macOS 上打开磁盘映像，将 Tomato Speaking 拖入「应用程序」。Windows 上打开安装包，按提示安装。首批安装包是预览版。macOS 安装包尚未经过 Apple 公证，Windows 安装包没有受信任的发布者签名。详情见发布说明。
+macOS 上打开磁盘映像，将 Tomato Speaking 拖入「应用程序」。Windows 上打开安装包，按提示安装。首批安装包是预览版。macOS 安装包已使用 Developer ID 签名并通过 Apple 公证。Windows 安装包未签名。详情见发布说明。
 
 ## 开始练习
 
